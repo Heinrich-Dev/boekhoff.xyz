@@ -27,6 +27,20 @@
     padding: 0px 10px;
 }
 
+.pictures {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+  padding: 16px;
+}
+
+.pictures img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+}
+
 .project-links {}
 
 .project-links a {

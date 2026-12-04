@@ -14,4 +14,36 @@
 
 <div class="main">
     <h1> Autonomous Surface Vehicle </h1>
+    <h2> January 2026 - November 2026 </h2>
+    <p>
+    The Autonomous Surface Vehicle, or ASV, or Robot Boat, was my research project during graduate school. It is a self-driving boat that we decided to build from scratch. It was quite the learning experience, to say the least. ASVs have gotten quite popular as of late, mostly for research. As tech improves the feasibility of ecological research crews to get a robotics person to throw together a boat with some sensors and the means to drive itself for them increases. They're also just really cool.
+    </p>
+    <p>
+    The boat is equipped with a Raspberry Pi 4B, a Blue Robotics Navigator flight controller, a 3DR GPS/Compass module, a MAVLink telemetry radio, a Gl.iNet router, a rechargeable LiPO battery pack, a couple electronic speed controllers, and a couple of cheap bi-directional motors from Amazon.
+    </p>
+    <p>
+    The main purpose of the boat was to test an algorithm from a recent paper that does navigation under uncertainty using patterns in the environment. It can be found <a href="https://ieeexplore.ieee.org/abstract/document/11127819?casa_token=iZXvloBphQkAAAAA:hpvV-eW657Y7QGGktojnnfUdpl-78CWrUG5nkotPD3sgFe4woiUb7fgXBNthZjLZhgrlCpUVYeeu">here</a>. I won't delve further into the algorithm here, you can read the paper if you are interested. Suffice to say, it was really interesting to us so we decided to base our research on it.
+    </p>
+    <p>
+    I'll admit that this was definitely a cart before the horse situation. We built the vessel and thought, "How can we turn this into a research paper?"
+    </p>
+    <p>
+    During our time making the boat we ran into tons of issues with the on-board compass and with magnetic field interference and noise in the compass readings. Enough noise to not be offset by built-in Kalman Filtering with ArduPilot. So, the research paper above really spoke to us.
+    </p>
+    <p>
+    The research spanned around a year and consisted of three distinct portions. The first was initial research and planning. This consisted mostly of me reading research articles and deciding how I wanted to go about constructing the boat. The second phase was building and testing. This was during the summer and involved a lot of trips to the lake nearby our university to test the functionality of the boat and troubleshoot as we added more and more in terms of components. Making a thing that can float and be controlled decently takes a lot more than you would think. The final phase was narrowing down what we actually wanted to do with the boat, nailing down a procedure for testing and doing some initial testing. And, of course, writing my thesis. As I am writing this the testing is not finished, but my contributions to the project are done. Let an undergrad take it out and test the algorithm, I've got jobs to apply for and a graduate level machine learning final in a week.
+    </p>
+    <p>
+    It was a wonderful project, I learned more than I did in all of my undergrad and it was a pleasure to take part in it. It got me going on doing hardware focused research which is something I've always wanted to do but never had the means of doing it. I also thought that to call myself a "Robotics Engineer" I should have built at least one robot that actually does something besides mosey around a room of pick up a colored block.
+    <p>
+    <p>
+    Below are a bunch of screenshots of us working on the boat.
+    </p>
+    <div class="pictures">
+        <img src="images/boat.jpg">
+        <img src="images/motors.jpg">
+        <img src="images/padden1.png">
+        <img src="images/padden2.png">
+        <img src="images/in_lake.png">
+    </div>
 </div>

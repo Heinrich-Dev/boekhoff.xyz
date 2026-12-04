@@ -14,4 +14,30 @@
 
 <div class="main">
     <h1> Microrobot Simulator </h1>
+    <h2> June 2025 - April 2026 </h2>
+    <p>
+    This project is a microrobotics simulator written in Python using Pymunk, a 2D physics library. It simulates wild bodies that are able to change shape. The robots change shape when "stimulated" enough. A robot is considered stimulated when it is surrounded by other robots for long enough. The mechanism is based on quorum sensing found in animals like ants. It's a strange and fun algorithm that became a corresponding paper. The lab I worked in specialized in minimalism. So, the idea is to design a system with the least complicated architecture on board each robot. Is it practical? Kind of. Is it interesting? You bet.
+    </p>
+    <p>
+    The paper was accepted to the World Symposium on the Algorithmic Foundations of Robots (WAFR) 2026 and I was very lucky to attend and present the research. It took place in Oulu, Finland - which was a huge bonus.
+    </p>
+    <p>
+    The project was started by my research advisor during their Post-Doc in 2022. They had submitted it to conferences twice before and did not get accepted. They trusted me enough to fix it and re-submit it to another conference. Third time's the charm, I suppose. The point being I can't say I did the whole thing by myself, so I'll list my contributions here.
+    </p>
+    <p>
+    On the simulation side, the bulk of my work was in quantifying the MIPS index at a given timestep in the simulation. MIPS stands for Motility Induced Phase Separation and <a href="https://ieeexplore.ieee.org/abstract/document/9835143">this paper</a> details a mathematical way to get a value from 0 to 1 that represents how "uniform" a group of robots is. This value was mainly used to act as a tunable parameter to have some light control over the robot swarm.
+    </p>
+    <p>
+    On the paper side, I worked on the "Algorithm Description" portion of the paper. This included a few paragraphs, some state machine diagrams, and pseudo-code all describing what is going on with the robots and their control scheme.
+    </p>
+    <p>
+    Below is a bunch of pictures of the conference and a couple screenshots of the simulator in action. I was in Finland for two weeks. The conference was the second week. For the first week, I attended a robotics summer school. I am including pictures from that, too.
+    </p>
+    <div class="pictures">
+        <img src="images/micro_sim.png">
+        <img src="images/UBISS2026_group_photo.JPG">
+        <img src="images/henry_presenting.jpg">
+        <img src="images/half_completed_robot.jpg">
+        <img src="images/screen_wafr.jpg">
+    </div>
 </div>
